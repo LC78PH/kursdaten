@@ -1,0 +1,29 @@
+name: Kurse laden
+
+on:
+  schedule:
+    - cron: '20 21 * * 1-5'   # Mo–Fr 21:20 UTC = 22:20 Uhr MEZ (nach US-Börsenschluss)
+  workflow_dispatch:          # manuell startbar über "Run workflow"
+
+permissions:
+  contents: write
+
+jobs:
+  laden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install yfinance pandas
+      - run: python kurse_laden.py
+      - name: Daten speichern
+        if: always()
+        run: |
+          git config user.name "kurs-bot"
+          git config user.email "kurs-bot@users.noreply.github.com"
+          git add daten
+          git diff --cached --quiet || git commit -m "Kurse $(date -u +%Y-%m-%d)"
+          git push
