@@ -1,5 +1,5 @@
 {
- "abgerufen_utc": "2026-12-29T03:47:11Z",
+ "abgerufen_utc": "2026-12-30T01:57:14Z",
  "anzahl_ok": 163,
  "anzahl_fehler": 2,
  "werte": {
@@ -48,8 +48,8 @@
   "AIR.PAR": {
    "ticker": "AIR.PA",
    "von": "2005-01-03",
-   "bis": "2026-12-24",
-   "zeilen": 5628
+   "bis": "2026-12-28",
+   "zeilen": 5629
   },
   "ALV.DEX": {
    "ticker": "ALV.DE",
@@ -978,8 +978,8 @@
   "EURUSD": {
    "ticker": "EURUSD=X",
    "von": "2005-01-03",
-   "bis": "2026-12-29",
-   "zeilen": 5703
+   "bis": "2026-12-30",
+   "zeilen": 5704
   }
  },
  "fehler": {
