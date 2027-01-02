@@ -1,5 +1,5 @@
 {
- "abgerufen_utc": "2027-01-01T01:59:22Z",
+ "abgerufen_utc": "2027-01-02T02:03:09Z",
  "anzahl_ok": 163,
  "anzahl_fehler": 2,
  "werte": {
@@ -12,32 +12,32 @@
   "AAPL": {
    "ticker": "AAPL",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "ABBV": {
    "ticker": "ABBV",
    "von": "2013-01-02",
-   "bis": "2026-12-30",
-   "zeilen": 3520
+   "bis": "2026-12-31",
+   "zeilen": 3521
   },
   "ABT": {
    "ticker": "ABT",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "ACN": {
    "ticker": "ACN",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "ADBE": {
    "ticker": "ADBE",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "ADS.DEX": {
    "ticker": "ADS.DE",
@@ -48,8 +48,8 @@
   "AIR.PAR": {
    "ticker": "AIR.PA",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5631
+   "bis": "2026-12-31",
+   "zeilen": 5632
   },
   "ALV.DEX": {
    "ticker": "ALV.DE",
@@ -60,68 +60,68 @@
   "AMAT": {
    "ticker": "AMAT",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "AMD": {
    "ticker": "AMD",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "AMGN": {
    "ticker": "AMGN",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "AMT": {
    "ticker": "AMT",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "AMZN": {
    "ticker": "AMZN",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "ANET": {
    "ticker": "ANET",
    "von": "2014-06-06",
-   "bis": "2026-12-30",
-   "zeilen": 3161
+   "bis": "2026-12-31",
+   "zeilen": 3162
   },
   "APO": {
    "ticker": "APO",
    "von": "2011-03-30",
-   "bis": "2026-12-30",
-   "zeilen": 3962
+   "bis": "2026-12-31",
+   "zeilen": 3963
   },
   "AVGO": {
    "ticker": "AVGO",
    "von": "2009-08-06",
-   "bis": "2026-12-30",
-   "zeilen": 4377
+   "bis": "2026-12-31",
+   "zeilen": 4378
   },
   "AXP": {
    "ticker": "AXP",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "BA": {
    "ticker": "BA",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "BAC": {
    "ticker": "BAC",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "BAS.DEX": {
    "ticker": "BAS.DE",
@@ -144,14 +144,14 @@
   "BKNG": {
    "ticker": "BKNG",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "BLK": {
    "ticker": "BLK",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "BMW.DEX": {
    "ticker": "BMW.DE",
@@ -162,8 +162,8 @@
   "BMY": {
    "ticker": "BMY",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "BNR.DEX": {
    "ticker": "BNR.DE",
@@ -174,32 +174,32 @@
   "BNY": {
    "ticker": "BNY",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "BRK.B": {
    "ticker": "BRK-B",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "BX": {
    "ticker": "BX",
    "von": "2007-06-22",
-   "bis": "2026-12-30",
-   "zeilen": 4912
+   "bis": "2026-12-31",
+   "zeilen": 4913
   },
   "C": {
    "ticker": "C",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "CAT": {
    "ticker": "CAT",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "CBK.DEX": {
    "ticker": "CBK.DE",
@@ -216,14 +216,14 @@
   "CMCSA": {
    "ticker": "CMCSA",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "COF": {
    "ticker": "COF",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "CON.DEX": {
    "ticker": "CON.DE",
@@ -234,38 +234,38 @@
   "COP": {
    "ticker": "COP",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "COST": {
    "ticker": "COST",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "CRM": {
    "ticker": "CRM",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "CSCO": {
    "ticker": "CSCO",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "CVS": {
    "ticker": "CVS",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "CVX": {
    "ticker": "CVX",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "DB1.DEX": {
    "ticker": "DB1.DE",
@@ -282,14 +282,14 @@
   "DE": {
    "ticker": "DE",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "DELL": {
    "ticker": "DELL",
    "von": "2016-08-17",
-   "bis": "2026-12-30",
-   "zeilen": 2607
+   "bis": "2026-12-31",
+   "zeilen": 2608
   },
   "DHER.DEX": {
    "ticker": "DHER.DE",
@@ -306,14 +306,14 @@
   "DHR": {
    "ticker": "DHR",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "DIS": {
    "ticker": "DIS",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "DTE.DEX": {
    "ticker": "DTE.DE",
@@ -330,8 +330,8 @@
   "DUK": {
    "ticker": "DUK",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "DWNI.DEX": {
    "ticker": "DWNI.DE",
@@ -342,8 +342,8 @@
   "EMR": {
    "ticker": "EMR",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "ENR.DEX": {
    "ticker": "ENR.DE",
@@ -372,8 +372,8 @@
   "FDX": {
    "ticker": "FDX",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "FME.DEX": {
    "ticker": "FME.DE",
@@ -402,50 +402,50 @@
   "GD": {
    "ticker": "GD",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "GE": {
    "ticker": "GE",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "GEV": {
    "ticker": "GEV",
    "von": "2024-03-27",
-   "bis": "2026-12-30",
-   "zeilen": 693
+   "bis": "2026-12-31",
+   "zeilen": 694
   },
   "GILD": {
    "ticker": "GILD",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "GM": {
    "ticker": "GM",
    "von": "2010-11-18",
-   "bis": "2026-12-30",
-   "zeilen": 4052
+   "bis": "2026-12-31",
+   "zeilen": 4053
   },
   "GOOGL": {
    "ticker": "GOOGL",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "GS": {
    "ticker": "GS",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "HD": {
    "ticker": "HD",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "HEI.DEX": {
    "ticker": "HEI.DE",
@@ -480,8 +480,8 @@
   "IBM": {
    "ticker": "IBM",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "IFX.DEX": {
    "ticker": "IFX.DE",
@@ -492,14 +492,14 @@
   "INTC": {
    "ticker": "INTC",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "INTU": {
    "ticker": "INTU",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "IQQL.DEX": {
    "ticker": "IQQL.DE",
@@ -510,32 +510,32 @@
   "ISRG": {
    "ticker": "ISRG",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "JNJ": {
    "ticker": "JNJ",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "JPM": {
    "ticker": "JPM",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "KKR": {
    "ticker": "KKR",
    "von": "2010-07-15",
-   "bis": "2026-12-30",
-   "zeilen": 4141
+   "bis": "2026-12-31",
+   "zeilen": 4142
   },
   "KO": {
    "ticker": "KO",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "LHA.DEX": {
    "ticker": "LHA.DE",
@@ -546,32 +546,32 @@
   "LIN": {
    "ticker": "LIN",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "LLY": {
    "ticker": "LLY",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "LMT": {
    "ticker": "LMT",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "LOW": {
    "ticker": "LOW",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "LRCX": {
    "ticker": "LRCX",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "LXS.DEX": {
    "ticker": "LXS.DE",
@@ -582,8 +582,8 @@
   "MA": {
    "ticker": "MA",
    "von": "2006-05-25",
-   "bis": "2026-12-30",
-   "zeilen": 5182
+   "bis": "2026-12-31",
+   "zeilen": 5183
   },
   "MBG.DEX": {
    "ticker": "MBG.DE",
@@ -594,44 +594,44 @@
   "MCD": {
    "ticker": "MCD",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "MDLZ": {
    "ticker": "MDLZ",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "MDT": {
    "ticker": "MDT",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "META": {
    "ticker": "META",
    "von": "2012-05-18",
-   "bis": "2026-12-30",
-   "zeilen": 3675
+   "bis": "2026-12-31",
+   "zeilen": 3676
   },
   "MMM": {
    "ticker": "MMM",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "MO": {
    "ticker": "MO",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "MRK": {
    "ticker": "MRK",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "MRK.DEX": {
    "ticker": "MRK.DE",
@@ -642,14 +642,14 @@
   "MS": {
    "ticker": "MS",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "MSFT": {
    "ticker": "MSFT",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "MTX.DEX": {
    "ticker": "MTX.DE",
@@ -660,8 +660,8 @@
   "MU": {
    "ticker": "MU",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "MUV2.DEX": {
    "ticker": "MUV2.DE",
@@ -672,32 +672,32 @@
   "NEE": {
    "ticker": "NEE",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "NFLX": {
    "ticker": "NFLX",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "NOW": {
    "ticker": "NOW",
    "von": "2012-06-29",
-   "bis": "2026-12-30",
-   "zeilen": 3646
+   "bis": "2026-12-31",
+   "zeilen": 3647
   },
   "NVDA": {
    "ticker": "NVDA",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "ORCL": {
    "ticker": "ORCL",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "P911.DEX": {
    "ticker": "P911.DE",
@@ -714,38 +714,38 @@
   "PANW": {
    "ticker": "PANW",
    "von": "2012-07-20",
-   "bis": "2026-12-30",
-   "zeilen": 3632
+   "bis": "2026-12-31",
+   "zeilen": 3633
   },
   "PEP": {
    "ticker": "PEP",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "PFE": {
    "ticker": "PFE",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "PG": {
    "ticker": "PG",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "PLTR": {
    "ticker": "PLTR",
    "von": "2020-09-30",
-   "bis": "2026-12-30",
-   "zeilen": 1570
+   "bis": "2026-12-31",
+   "zeilen": 1571
   },
   "PM": {
    "ticker": "PM",
    "von": "2008-03-17",
-   "bis": "2026-12-30",
-   "zeilen": 4728
+   "bis": "2026-12-31",
+   "zeilen": 4729
   },
   "PSM.DEX": {
    "ticker": "PSM.DE",
@@ -762,8 +762,8 @@
   "QCOM": {
    "ticker": "QCOM",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "QIA.DEX": {
    "ticker": "QIA.DE",
@@ -780,8 +780,8 @@
   "RTX": {
    "ticker": "RTX",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "RWE.DEX": {
    "ticker": "RWE.DE",
@@ -798,14 +798,14 @@
   "SBUX": {
    "ticker": "SBUX",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "SCHW": {
    "ticker": "SCHW",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "SDF.DEX": {
    "ticker": "SDF.DE",
@@ -828,14 +828,14 @@
   "SO": {
    "ticker": "SO",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "SPY": {
    "ticker": "SPY",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "SRT3.DEX": {
    "ticker": "SRT3.DE",
@@ -858,8 +858,8 @@
   "T": {
    "ticker": "T",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "TKA.DEX": {
    "ticker": "TKA.DE",
@@ -870,20 +870,20 @@
   "TMO": {
    "ticker": "TMO",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "TMUS": {
    "ticker": "TMUS",
    "von": "2007-04-19",
-   "bis": "2026-12-30",
-   "zeilen": 4957
+   "bis": "2026-12-31",
+   "zeilen": 4958
   },
   "TSLA": {
    "ticker": "TSLA",
    "von": "2010-06-29",
-   "bis": "2026-12-30",
-   "zeilen": 4152
+   "bis": "2026-12-31",
+   "zeilen": 4153
   },
   "TUI1.DEX": {
    "ticker": "TUI1.DE",
@@ -894,44 +894,44 @@
   "TXN": {
    "ticker": "TXN",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "UBER": {
    "ticker": "UBER",
    "von": "2019-05-10",
-   "bis": "2026-12-30",
-   "zeilen": 1921
+   "bis": "2026-12-31",
+   "zeilen": 1922
   },
   "UNH": {
    "ticker": "UNH",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "UNP": {
    "ticker": "UNP",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "UPS": {
    "ticker": "UPS",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "USB": {
    "ticker": "USB",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "V": {
    "ticker": "V",
    "von": "2008-03-19",
-   "bis": "2026-12-30",
-   "zeilen": 4726
+   "bis": "2026-12-31",
+   "zeilen": 4727
   },
   "VNA.DEX": {
    "ticker": "VNA.DE",
@@ -948,26 +948,26 @@
   "VZ": {
    "ticker": "VZ",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "WFC": {
    "ticker": "WFC",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "WMT": {
    "ticker": "WMT",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "XOM": {
    "ticker": "XOM",
    "von": "2005-01-03",
-   "bis": "2026-12-30",
-   "zeilen": 5533
+   "bis": "2026-12-31",
+   "zeilen": 5534
   },
   "ZAL.DEX": {
    "ticker": "ZAL.DE",
